@@ -1,13 +1,13 @@
-# =============================================================================
+# ------------------------------------------------------------------------------
 # Example: GPU Training with NVIDIA T4
-# =============================================================================
+# ------------------------------------------------------------------------------
 
 provider "aws" {
   region = "us-east-1"
 }
 
 module "training" {
-  source = "../"
+  source = "../../"
 
   project_name      = "my-ml-project"
   environment       = "prod"
@@ -26,3 +26,4 @@ output "instance_ip" {
 output "artifacts" {
   value = module.training.artifacts_path
 }
+

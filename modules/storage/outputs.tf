@@ -1,0 +1,18 @@
+# ------------------------------------------------------------------------------
+# Storage Module - Outputs
+# ------------------------------------------------------------------------------
+
+output "bucket_id" {
+  description = "S3 bucket ID"
+  value       = aws_s3_bucket.artifacts.id
+}
+
+output "bucket_arn" {
+  description = "S3 bucket ARN"
+  value       = aws_s3_bucket.artifacts.arn
+}
+
+output "bucket_domain" {
+  description = "S3 bucket domain name"
+  value       = aws_s3_bucket.artifacts.bucket_domain_name
+}
