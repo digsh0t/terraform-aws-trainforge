@@ -13,7 +13,7 @@ module "training" {
   environment       = "dev"
   instance_type     = "t3.medium"
   repo_url          = "https://github.com/username/ml-training-demo.git"
-  training_script   = "train.py"
+  run_command       = "python train.py --output /opt/outputs"
   requirements_file = "requirements.txt"
   run_id            = "run-001"
 }

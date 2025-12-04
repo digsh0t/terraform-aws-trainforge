@@ -10,7 +10,7 @@ echo "=============================================="
 echo "Run ID: ${run_id}"
 echo "Instance Type: ${instance_type}"
 echo "Repository: ${repo_url}"
-echo "Training Script: ${training_script}"
+echo "Run Command: ${run_command}"
 echo "Started at: $(date)"
 echo "=============================================="
 
@@ -73,11 +73,11 @@ fi
 
 # Run training
 echo "=============================================="
-echo "Starting training: ${training_script}"
+echo "Running: ${run_command}"
 echo "=============================================="
 
 TRAINING_START=$(date +%s)
-python ${training_script} --output /opt/outputs 2>&1 || TRAIN_EXIT_CODE=$?
+${run_command} 2>&1 || TRAIN_EXIT_CODE=$?
 TRAINING_END=$(date +%s)
 TRAINING_DURATION=$((TRAINING_END - TRAINING_START))
 

@@ -82,7 +82,7 @@ module "compute" {
   root_volume_size      = var.root_volume_size
   run_id                = var.run_id
   repo_url              = var.repo_url
-  training_script       = var.training_script
+  run_command           = var.run_command
   requirements_file     = var.requirements_file
   bucket_name           = module.storage.bucket_id
   auto_shutdown_minutes = var.auto_shutdown_minutes

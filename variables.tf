@@ -37,10 +37,10 @@ variable "repo_url" {
   type        = string
 }
 
-variable "training_script" {
-  description = "Path to the training script to execute"
+variable "run_command" {
+  description = "Command to run for training (e.g., 'python train.py' or 'bash run.sh')"
   type        = string
-  default     = "train.py"
+  default     = "python train.py"
 }
 
 variable "requirements_file" {

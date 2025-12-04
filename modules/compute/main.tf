@@ -66,7 +66,7 @@ resource "aws_instance" "this" {
     run_id                = var.run_id
     instance_type         = var.instance_type
     repo_url              = var.repo_url
-    training_script       = var.training_script
+    run_command           = var.run_command
     requirements_file     = var.requirements_file
     bucket_name           = var.bucket_name
     auto_shutdown_minutes = var.auto_shutdown_minutes

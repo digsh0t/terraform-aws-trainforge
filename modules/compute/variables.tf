@@ -43,8 +43,8 @@ variable "repo_url" {
   type        = string
 }
 
-variable "training_script" {
-  description = "Training script path"
+variable "run_command" {
+  description = "Command to run for training"
   type        = string
 }
 

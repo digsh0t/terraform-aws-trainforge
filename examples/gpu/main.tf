@@ -13,7 +13,7 @@ module "training" {
   environment       = "prod"
   instance_type     = "g4dn.xlarge"
   repo_url          = "https://github.com/username/ml-training-demo.git"
-  training_script   = "train.py"
+  run_command       = "python train.py --output /opt/outputs"
   requirements_file = "requirements.txt"
   run_id            = "gpu-run-001"
   root_volume_size  = 100
